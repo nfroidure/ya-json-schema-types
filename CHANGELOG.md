@@ -1,3 +1,5 @@
+## [2.0.4](https://github.com/nfroidure/ya-json-schema-types/compare/v2.0.3...v2.0.4) (2026-12-25)
+
 ## [2.0.3](https://github.com/nfroidure/ya-json-schema-types/compare/v2.0.2...v2.0.3) (2026-12-18)
 
 ## [2.0.2](https://github.com/nfroidure/ya-json-schema-types/compare/v2.0.1...v2.0.2) (2026-04-07)
